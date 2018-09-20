@@ -19,4 +19,4 @@ Before the binary masks can go to vision.BlobAnalysis, however, they need to be 
 Once a frame with detections has been run through vision.BlobAnalysis, we store the bounding box coordinates, and, if these are the first detections of the video, we consider them candidates for active tracking, and store those in a structure. We then start a loop comparing new detections with the last detections that have been stored in active tracks. If their bounding boxes overlap by over 50%, we interpret that to mean that these new detections belong to the car from that particular active track. We also have a counter set up so that if no new detections are associated with a track for over 20 frames, the track is no longer considered active, or onscreen, and those tracks are removed from the active tracks structure and placed in a structure of car candidates instead. If a track has over 42 bounding box detections in it, it is considered to have actually tracked a car, and the counter tallying legitimate car detections goes up.
 
 Plot
-
+![](https://ibb.co/diuk6e)
