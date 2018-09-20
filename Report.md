@@ -1,6 +1,6 @@
 System Performance
 
-The system has a bit of trouble when it comes to false negatives and false detections, depending on how the values are set for noise cleaning, and how crowded the scene is.
+The system has a bit of trouble when it comes to false negatives and false detections, depending on how the values are set for noise cleaning, how crowded the scene is, and the appearance of cars. Something like a third of cars passing by on screen would not be registered by our detection code, and just as often multiple detections would appear for a single vehicle. Incidentally, during our test runs, these factors balanced out so that the final tally for car detections came very close to the number of cars we counted manually -- however, this is still not indicative of reliability, considering how many variables as mentioned above can go awry.
 
 Possible Improvements
 
